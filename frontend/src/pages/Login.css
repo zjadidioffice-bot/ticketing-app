@@ -1,0 +1,200 @@
+
+* {
+    box-sizing: border-box;
+}
+
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+    background: #f3f7f5;
+    direction: rtl;
+    font-family: Tahoma, sans-serif;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 1050px;
+    min-height: 620px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.08);
+}
+
+/* بخش معرفی */
+
+.login-intro {
+    background: linear-gradient(145deg, #087f5b, #075c45);
+    color: white;
+    padding: 45px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    direction: ltr;
+    justify-content: flex-end;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.brand-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+}
+
+.intro-content {
+    max-width: 390px;
+}
+
+.intro-content h1 {
+    font-size: 32px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.intro-content p {
+    font-size: 15px;
+    line-height: 2.2;
+    color: #e0f2eb;
+}
+
+.intro-footer {
+    font-size: 13px;
+    color: #d0eee2;
+}
+
+/* فرم ورود */
+
+.login-form-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 45px;
+}
+
+.login-form-wrapper {
+    width: 100%;
+    max-width: 360px;
+}
+
+.login-form-wrapper h2 {
+    font-size: 27px;
+    color: #183b30;
+    margin-bottom: 12px;
+}
+
+.login-description {
+    color: #7b8b84;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    color: #344b42;
+    margin-bottom: 10px;
+}
+
+.form-group input {
+    width: 100%;
+    height: 48px;
+    border: 1px solid #dce5e0;
+    border-radius: 9px;
+    padding: 0 14px;
+    outline: none;
+    font-size: 14px;
+    font-family: inherit;
+}
+
+.form-group input:focus {
+    border-color: #087f5b;
+    box-shadow: 0 0 0 3px rgba(8, 127, 91, 0.1);
+}
+
+.login-button {
+    width: 100%;
+    height: 49px;
+    border: none;
+    border-radius: 9px;
+    background: #087f5b;
+    color: white;
+    font-size: 15px;
+    font-family: inherit;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.login-button:hover {
+    background: #066b4c;
+}
+
+.login-help {
+    font-size: 12px;
+    color: #8a9891;
+    line-height: 2;
+    text-align: center;
+    margin-top: 28px;
+}
+
+/* نمایش در موبایل */
+
+@media (max-width: 750px) {
+    .login-page {
+        padding: 15px;
+    }
+
+    .login-container {
+        grid-template-columns: 1fr;
+    }
+
+    .login-intro {
+        min-height: 260px;
+        padding: 30px;
+    }
+
+    .intro-content h1 {
+        font-size: 23px;
+    }
+
+    .intro-footer {
+        display: none;
+    }
+
+    .login-form-section {
+        padding: 35px 25px;
+    }
+}
+
+
+.login-error {
+    background: #fff0f0;
+    color: #c62828;
+    border: 1px solid #ffcaca;
+    border-radius: 8px;
+    padding: 11px 13px;
+    font-size: 13px;
+    margin-bottom: 15px;
+    line-height: 1.8;
+}
